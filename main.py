@@ -1,6 +1,6 @@
 import os
 
-LINE = "Boss, congrats presenting my spreadsheet to the board — you read my hidden note in cell F47, 'don't mention Q3 is shaky,' out loud like it was your strategy."
+LINE = "Boss, congrats presenting my spreadsheet to the board: you read my tiny red F47 note, 'DON'T mention Q3 is shaky,' out loud — then paused for applause for 'your strategy.'"
 
 def main():
     out_dir = "/output"
